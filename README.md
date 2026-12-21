@@ -1,4 +1,4 @@
-# Zenelejátszó
+# Novra Music
 Csak annak aki unja a reklámokat és nem akar Spotify prémiumot venni.
 
 Az appnak a fejlesztése elkeződött androidra.
